@@ -378,33 +378,3 @@ For issues or questions:
 2. Review the "How to Use" guide
 3. Try clearing cache and reloading
 4. Test in a different browser
-
-## License
-
-This project is licensed under the **MIT License**. See [LICENSE](LICENSE) file for full details.
-
-**MIT License Summary**: You are free to use, modify, and distribute this software for any purpose, provided you include the original license and copyright notice.
-
-## Credits & Acknowledgments
-
-**Created for**: IEEE Mission Tomorrow Career Exploration Event  
-**Event**: Hosted by Chamber RVA for 11,000+ eighth graders in Richmond  
-**Presented by**: IEEE Region 3 Richmond
-
-**Learning Inspiration**:
-- NIST Cybersecurity guidelines
-- OWASP security best practices
-- Password strength research
-
-**Special Thanks**:
-- IEEE Region 3 Richmond for volunteering
-- Chamber RVA for organizing Mission Tomorrow
-- All educators supporting STEM and cybersecurity education
-
----
-
-**Last Updated**: November 2025  
-**Version**: 1.0  
-**Type**: Interactive Web Application  
-**Use Case**: Cybersecurity Education & Password Strength Analysis  
-**Privacy**: Client-side processing only — No data sent anywhere
